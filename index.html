@@ -258,7 +258,7 @@
     <div class="wrap">
       <header class="page">
         <h1>Sports Teams</h1>
-        <p class="lede">Records, standings, next games, and latest results for the six teams followed here. Scores and schedules come from ESPN.</p>
+        <p class="lede">Records, standings, next games, and latest results for the seven teams followed here. Scores and schedules come from ESPN.</p>
         <div class="status-row">
           <button class="btn" id="refreshBtn" type="button">Refresh scores</button>
           <p id="statusText" role="status">Loading the latest from ESPN…</p>
@@ -269,6 +269,7 @@
         </div>
         <nav class="teams-nav" aria-label="Teams">
           <a href="#lions"><span class="dot" style="--c:#0076b6"></span>Detroit Lions</a>
+          <a href="#patriots"><span class="dot" style="--c:#002a5c"></span>New England Patriots</a>
           <a href="#tigers"><span class="dot" style="--c:#fa4616"></span>Detroit Tigers</a>
           <a href="#pistons"><span class="dot" style="--c:#c8102e"></span>Detroit Pistons</a>
           <a href="#redsox"><span class="dot" style="--c:#bd3039"></span>Boston Red Sox</a>
@@ -332,6 +333,8 @@
       var TEAMS = [
         { key: "lions", anchor: "lions", name: "Detroit Lions", short: "Lions",
           league: "NFL · NFC North", path: "football/nfl", id: "8", color: "#0076b6" },
+        { key: "patriots", anchor: "patriots", name: "New England Patriots", short: "Patriots",
+          league: "NFL · AFC East", path: "football/nfl", id: "17", color: "#002a5c" },
         { key: "tigers", anchor: "tigers", name: "Detroit Tigers", short: "Tigers",
           league: "MLB · AL Central", path: "baseball/mlb", id: "6", color: "#fa4616" },
         { key: "pistons", anchor: "pistons", name: "Detroit Pistons", short: "Pistons",
@@ -354,6 +357,13 @@
           live: null,
           last: { title: "at Miami Dolphins", result: "Won 19–9", detail: "Final · Sun, Nov 8" },
           next: { title: "vs New England Patriots", when: "Sun, Nov 15 · 9:30 AM ET", extra: "" }
+        },
+        patriots: {
+          record: "5-4", standing: "2nd in AFC East",
+          espn: "https://www.espn.com/nfl/team/_/name/ne/new-england-patriots",
+          live: null,
+          last: { title: "vs Green Bay Packers", result: "Lost 27–45", detail: "Final · Sun, Nov 8" },
+          next: { title: "at Detroit Lions", when: "Sun, Nov 15 · 9:30 AM ET", extra: "" }
         },
         tigers: {
           record: "76-86", standing: "2026 season complete",
